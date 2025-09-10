@@ -1,0 +1,52 @@
+# API Documentation
+
+## Overview
+This project is a .NET 8 REST API** built with:
+
+- **MongoDB Atlas** (via Mongoose) for data persistence.
+- **Zod** for request validation.
+- **JWT (jsonwebtoken)** for authentication and authorization.
+- **Multer** for file uploads.
+- **Jest** for testing.
+
+The API provides:
+- Authentication (login, logout, refresh, current user)
+- Employee & Department management
+- User administration
+- Import/export features
+
+---
+
+## Tech Stack
+- **Express.js** – Web framework
+- **Mongoose** – ODM for MongoDB
+- **Zod** – Validation
+- **jsonwebtoken** – Access & refresh token management
+- **Multer** – File upload handling
+- **Jest** – Testing
+
+---
+## Database
+
+The database is a MongoDB database, hosted on MongoDb Atlas.
+
+<img width="900" src="https://github.com/user-attachments/assets/94b20eb9-8906-441a-9321-d6ff4b697a5a" />
+ 
+---
+
+## Middleware
+- **asyncUtilWrap** → Wraps async route handlers for error handling
+- **validateAccessToken** → Verifies JWT access token
+- **anonymous** → Allows anonymous access to specific routes
+- **multerMiddleware** → Handles file uploads
+
+---
+
+## Endpoints
+- [Authentication](Authentication)
+- [Departments](Departments)
+- [Employees](Employees)
+- [Import Employees](ImportEmployees)
+- [Import Employees History](ImportEmployeesHistory)
+- [Users](Users)
+- [Testing](Testing)
