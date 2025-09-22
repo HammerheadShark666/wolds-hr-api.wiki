@@ -4,6 +4,7 @@
 This project is a .NET 8 REST API** built with:
 
 - **MS Sql Server** for data persistence.
+- **Minimal Api**
 - **Fluent Validation** for request validation.
 - **JWT (jsonwebtoken)** for authentication and authorization. 
 - **Postman** for intergration testing.
