@@ -5,8 +5,7 @@ This project is a .NET 8 REST API** built with:
 
 - **MS Sql Server** for data persistence.
 - **Fluent Validation** for request validation.
-- **JWT (jsonwebtoken)** for authentication and authorization.
-- **Multer** for file uploads.
+- **JWT (jsonwebtoken)** for authentication and authorization. 
 - **Postman** for intergration testing.
 - **Azure Storage**
 
