@@ -137,7 +137,8 @@ To delete an employee, send a `DELETE` request to `/v1/employees/:id`. Example r
 ---
 ### POST employees/photo/upload/:id
 
-To upload a profile photo for an employee, send a `POST` request to `/v1/employees/photo/upload/:id` with multipart/form-data containing a `photo` field. The server responds with:
+To upload a profile photo for an employee, send a `POST` request to `/v1/employees/photo/upload/:id` with multipart/form-data containing a `photo` field.  
+The photo is saved to Azure Storage. The server responds with:
 
 ```
 { 
