@@ -13,7 +13,7 @@ This project is a .NET 8 REST API** built with:
 The API provides:
 - Authentication (login, logout, refresh)
 - Employee & Department management 
-- Import/export features for employees
+- Import for employees
  
 ---
 ## Database
