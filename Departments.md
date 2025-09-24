@@ -8,8 +8,8 @@ This API allows you to manage departments, including creating, retrieving, updat
 To list all departments, send a `GET` request to `/v1/departments`. If authenticated, the server will return a JSON array of department objects:
 ```
 [
-  { "id": "1", "name": "Engineering" },
-  { "id": "2", "name": "Human Resources" }
+  { "id": "1873aa0a-86fc-4773-ad33-641ba3851be1", "name": "Engineering" },
+  { "id": "faf8775c-9d71-480b-92aa-0e65690d388c", "name": "Human Resources" }
 ]
 ```
 ---
@@ -24,7 +24,7 @@ To create a new department, send a `POST` request to `/v1/departments` with a JS
 The server will respond with the created department object:
 ```
 {
-  "id": "3",
+  "id": "1873aa0a-86fc-4773-ad33-641ba3851be1",
   "name": "Finance"
 }
 ```
@@ -34,7 +34,7 @@ The server will respond with the created department object:
 To retrieve a specific department by ID, send a `GET` request to `/v1/departments/:id`, replacing `:id` with the department's ID. Example response:
 ```
 {
-  "id": "1",
+  "id": "1873aa0a-86fc-4773-ad33-641ba3851be1",
   "name": "Engineering"
 }
 ```
@@ -44,7 +44,7 @@ To retrieve a specific department by ID, send a `GET` request to `/v1/department
 To retrieve a specific department by name, send a `GET` request to `/v1/departments/name/:name`, replacing `:name` with the department's name. Example response:
 ```
 {
-  "id": "1",
+  "id": "1873aa0a-86fc-4773-ad33-641ba3851be1",
   "name": "Engineering"
 }
 ```
@@ -61,7 +61,7 @@ The server will respond with the updated department object:
 ```
 { 
   "message": "Department updated successfully", 
-  "departmentId": 1 
+  "departmentId": 1873aa0a-86fc-4773-ad33-641ba3851be1 
 }
 ```
 ---
