@@ -1,4 +1,4 @@
-# Employee Import Endpoints
+# Import Employee Endpoints
 
 This API endpoint allows the importing of employees from CSV file. Requests are validated using Fluent Validation. Endpoints are protected with JWT-based authentication stored in HTTP-only cookies.
 
