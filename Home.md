@@ -11,7 +11,7 @@ This project is a .NET 8 REST API** built with:
 - **Azure Storage**
 
 The API provides:
-- Authentication (login, logout, refresh, current user)
+- Authentication (login, logout, refresh)
 - Employee & Department management
 - User administration
 - Import/export features for employees
