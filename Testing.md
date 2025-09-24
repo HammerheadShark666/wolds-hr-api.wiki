@@ -20,7 +20,14 @@ The test include CRUD operations, search functionality, file uploads, and import
 
 The automated testing is done as part of the CI/CD workflow.
 
+## Integration Tests
+
 <img width="900" src="https://github.com/user-attachments/assets/fa84562c-e5b2-4e2b-a789-03e9f08ddf80" />
+
+## Unit Tests
+
+<img width="900" src="https://github.com/user-attachments/assets/07e43728-d004-4f99-ac82-481415486a6b" />
+
 
 
 ---
