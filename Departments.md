@@ -12,22 +12,7 @@ To list all departments, send a `GET` request to `/v1/departments`. If authentic
   { "id": "faf8775c-9d71-480b-92aa-0e65690d388c", "name": "Human Resources" }
 ]
 ```
----
-### POST /departments
 
-To create a new department, send a `POST` request to `/v1/departments` with a JSON body containing the department name:
-```
-{
-  "name": "Finance"
-}
-```
-The server will respond with the created department object:
-```
-{
-  "id": "1873aa0a-86fc-4773-ad33-641ba3851be1",
-  "name": "Finance"
-}
-```
 ---
 ### GET /departments/:id
 
@@ -46,6 +31,22 @@ To retrieve a specific department by name, send a `GET` request to `/v1/departme
 {
   "id": "1873aa0a-86fc-4773-ad33-641ba3851be1",
   "name": "Engineering"
+}
+```
+---
+### POST /departments
+
+To create a new department, send a `POST` request to `/v1/departments` with a JSON body containing the department name:
+```
+{
+  "name": "Finance"
+}
+```
+The server will respond with the created department object:
+```
+{
+  "id": "1873aa0a-86fc-4773-ad33-641ba3851be1",
+  "name": "Finance"
 }
 ```
 ---
