@@ -12,7 +12,11 @@ Tests cover:
 
 The test include CRUD operations, search functionality, file uploads, and import history management.
 
-The automated testing is done as part of the CI/CD worlflow.
+## Postman Collection Run
+
+<img width="900" src="https://github.com/user-attachments/assets/89628b1c-87ed-4364-9ccb-277e5876b8bc" />
+ 
+The automated testing is done as part of the CI/CD workflow.
 
 ---
 ### Code
