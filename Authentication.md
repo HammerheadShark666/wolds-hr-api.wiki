@@ -57,10 +57,5 @@ This approach ensures tokens are **secure from JavaScript**, reducing XSS risks,
 ---
 ### Code
 
-The code for login routes can be found at [Github Code](https://github.com/HammerheadShark666/wolds-hr-api-node-js/blob/main/src/routes/login.routes.ts)
-
-The code for authenticate routes can be found at [Github Code](https://github.com/HammerheadShark666/wolds-hr-api-node-js/blob/main/src/routes/authenticate.routes.ts)
-
-The code for refresh token routes can be found at [Github Code](https://github.com/HammerheadShark666/wolds-hr-api-node-js/blob/main/src/routes/refreshToken.routes.ts)
-
+The code for authentication can be found at [Github Code](https://github.com/HammerheadShark666/wolds-hr-api/blob/main/wolds-hr-api/Endpoint/EndpointsAuthentication.cs)
 
