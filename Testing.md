@@ -16,7 +16,12 @@ The test include CRUD operations, search functionality, file uploads, and import
 
 <img width="900" src="https://github.com/user-attachments/assets/89628b1c-87ed-4364-9ccb-277e5876b8bc" />
  
+## CI/CD Testing
+
 The automated testing is done as part of the CI/CD workflow.
+
+<img width="900" src="https://github.com/user-attachments/assets/fa84562c-e5b2-4e2b-a789-03e9f08ddf80" />
+
 
 ---
 ### Code
