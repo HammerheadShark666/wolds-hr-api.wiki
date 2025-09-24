@@ -31,5 +31,5 @@ The database is a MS Sql Server database, hosted on Azure.
 - [Departments](Departments)
 - [Employees](Employees)
 - [Import Employees](Import-Employees)
-- [Import Employees History](ImportEmployeesHistory)
+- [Import Employees History](Import-Employees-History)
 - [Testing](Testing)
