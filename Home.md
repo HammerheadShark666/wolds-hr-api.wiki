@@ -28,7 +28,7 @@ The database is a MS Sql Server database, hosted on Azure.
 
 ## Hosting
 
-The api is hosted in an Azure App Service.
+The api is hosted on an Azure App Service.
 
 <img width="900" src="https://github.com/user-attachments/assets/db467dc9-b15e-4890-adb7-d0af71433552" />
 
