@@ -3,12 +3,14 @@
 ## Overview
 This project is a .NET 8 REST API** built with:
 
-- **MS Sql Server** for data persistence.
+- **Azure Sql Server** for data persistence.
 - **Minimal Api**
 - **Fluent Validation** for request validation.
 - **JWT (jsonwebtoken - HttpOnly)** for authentication and authorization. 
 - **Postman** for intergration testing.
 - **Azure Storage**
+- **Hosted on Azure Service App**
+- **Deployed with CI/CD through Github**
 
 The API provides:
 - Authentication (login, logout, refresh)
