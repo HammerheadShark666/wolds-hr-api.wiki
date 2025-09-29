@@ -7,6 +7,7 @@ This project is a .NET 8 REST API** built with:
 - **Minimal Api**
 - **Fluent Validation** for request validation.
 - **JWT (jsonwebtoken - HttpOnly)** for authentication and authorization. 
+- **Unit Testing**
 - **Postman** for intergration testing.
 - **Azure Storage**
 - **Hosted on Azure Service App**
