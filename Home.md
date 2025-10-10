@@ -23,7 +23,7 @@ The API provides:
 
 The database is a MS Sql Server database, hosted on Azure.
   
-<img width="1000" src="https://github.com/user-attachments/assets/294605ed-90e4-41f8-ae90-3a267ea00259" />
+<img width="1200" src="https://github.com/user-attachments/assets/294605ed-90e4-41f8-ae90-3a267ea00259" />
  
 ---
 
@@ -31,7 +31,7 @@ The database is a MS Sql Server database, hosted on Azure.
 
 The api is hosted on an Azure App Service.
 
-<img width="1000" src="https://github.com/user-attachments/assets/db467dc9-b15e-4890-adb7-d0af71433552" />
+<img width="1200" src="https://github.com/user-attachments/assets/db467dc9-b15e-4890-adb7-d0af71433552" />
 
 ---
 
@@ -39,7 +39,7 @@ The api is hosted on an Azure App Service.
 
 Photos are stored in an Azure Storage Container
 
-<img width="1000" src="https://github.com/user-attachments/assets/9df40b23-5860-4d08-8376-1232caea16f5" />
+<img width="1200" src="https://github.com/user-attachments/assets/9df40b23-5860-4d08-8376-1232caea16f5" />
 
 ---
 
