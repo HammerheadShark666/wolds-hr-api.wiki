@@ -1,4 +1,4 @@
-# Testing
+### Overview
 
 This API uses **Postman** for automated testing of all endpoints. Authentication is handled via HTTP-only cookies, and Fluent Validation validate all requests.
 
